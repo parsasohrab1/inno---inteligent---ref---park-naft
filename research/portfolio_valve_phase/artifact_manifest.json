@@ -1,0 +1,37 @@
+{
+  "research_only": true,
+  "source_local_directory": "research-data/portfolio-cbm/valve_phase",
+  "selected_artifact": "hgb.joblib",
+  "artifacts": [
+    {
+      "filename": "extra_trees.joblib",
+      "sha256": "08625d413656024b5a771556d6148aa8ddfca39096d7b5ede0a0b4ffab9bc310",
+      "bytes": 1123571,
+      "input_features": 588,
+      "selected": false
+    },
+    {
+      "filename": "hgb.joblib",
+      "sha256": "90f1bcaefda2b0e08c63ff03fae37f6ab363d50e6a065633df3cecdf4e4dd11b",
+      "bytes": 854384,
+      "input_features": 588,
+      "selected": true
+    },
+    {
+      "filename": "logistic.joblib",
+      "sha256": "0cb9afb8b470f3192fc5cf8b3f130ab0821b83b359b827956d93d7eb0d02f984",
+      "bytes": 34371,
+      "input_features": 588,
+      "selected": false
+    },
+    {
+      "filename": "rbf_svc.joblib",
+      "sha256": "1058939e2b36ef4c1e8160f271c84498f095d2068cebdb2a5cad76c18f2bac87",
+      "bytes": 4646841,
+      "input_features": 588,
+      "selected": false
+    }
+  ],
+  "selected_repository_path": "models/hgb.joblib",
+  "dataset_repository_path": null
+}
