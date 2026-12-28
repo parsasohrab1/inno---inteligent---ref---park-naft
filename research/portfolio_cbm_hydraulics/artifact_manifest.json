@@ -1,0 +1,54 @@
+{
+  "status": "trained and deserialized in research workspace; not deployed; files not included in Git",
+  "relative_output_directory": "research-data/portfolio-cbm/model_outputs",
+  "artifacts": [
+    {
+      "file": "accumulator_extra_trees.joblib",
+      "sha256": "1184d0c29d1ba7d8016a05c3bc6512cdff38f1d67f401de4c71c7cb33337efe1",
+      "bytes": 1928615,
+      "input_features": 80
+    },
+    {
+      "file": "accumulator_logistic.joblib",
+      "sha256": "5075e8daf5319cc81afa75101560a7ac3f5f1dc86560593026cb7ff3c79438ef",
+      "bytes": 5263,
+      "input_features": 80
+    },
+    {
+      "file": "cooler_extra_trees.joblib",
+      "sha256": "6853719297cc4f03db0b4dcb64ba890e3550d8a9cd2093cca33593188467f252",
+      "bytes": 218475,
+      "input_features": 80
+    },
+    {
+      "file": "cooler_logistic.joblib",
+      "sha256": "72832f0dce224fa97ec133931b5b5e9c93bb8930fc6dd30ea7fe2e87c183fea9",
+      "bytes": 4628,
+      "input_features": 80
+    },
+    {
+      "file": "pump_leakage_extra_trees.joblib",
+      "sha256": "30909a62bc9dd7236e33dd8b65ffa7fd90e7bd5b69bebbe6b82b5a5ede302b5b",
+      "bytes": 660922,
+      "input_features": 80
+    },
+    {
+      "file": "pump_leakage_logistic.joblib",
+      "sha256": "ae20eb529830860b148ee737b4099d9ffcb218d6c54b84bb57161ecb11702fcc",
+      "bytes": 4633,
+      "input_features": 80
+    },
+    {
+      "file": "valve_extra_trees.joblib",
+      "sha256": "18358855f7bda5ab8313161b8ebcff9e43b8dbeca44109d071efc3269ef0e732",
+      "bytes": 2730867,
+      "input_features": 80
+    },
+    {
+      "file": "valve_logistic.joblib",
+      "sha256": "001e95ae3ef6e47bca52d64601d7c2ec3099afac58331ac46f1c41af0c12b13a",
+      "bytes": 5259,
+      "input_features": 80
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "source": "UCI Condition monitoring of hydraulic systems 447, measured test rig; CC BY 4.0",
+  "file_sha256": {
+    "FS1.txt": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375",
+    "FS2.txt": "5ee983f88e15ee054846b183224ebcab568b07e3bbe70a4f7f838e603cf1177f",
+    "TS1.txt": "49cae5e9013d8e230698d95f53a98bb77fedfe3c86985b812cf701dcc9ef06d8",
+    "TS2.txt": "34115a5b86886d83c0592c1ed259605634a8c83d3a051e97bf3e5790f1db58fa",
+    "TS3.txt": "cc271852b4caad39a3b8f5c36d948b57f6cab761dad8b4c7bdd7cb7e99c0b980",
+    "TS4.txt": "548b903f7cd4ea7f2497c0063bdda4bdf8793d55ff43a7d694b8cb835eaf2f55",
+    "VS1.txt": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99",
+    "EPS1.txt": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+    "PS1.txt": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+    "PS2.txt": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5",
+    "profile.txt": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a"
+  },
+  "rows": 2205,
+  "feature_names": [
+    "FS1_mean",
+    "FS1_std",
+    "FS1_min",
+    "FS1_max",
+    "FS1_q10",
+    "FS1_q90",
+    "FS1_first_half_mean",
+    "FS1_second_half_mean",
+    "FS2_mean",
+    "FS2_std",
+    "FS2_min",
+    "FS2_max",
+    "FS2_q10",
+    "FS2_q90",
+    "FS2_first_half_mean",
+    "FS2_second_half_mean",
+    "TS1_mean",
+    "TS1_std",
+    "TS1_min",
+    "TS1_max",
+    "TS1_q10",
+    "TS1_q90",
+    "TS1_first_half_mean",
+    "TS1_second_half_mean",
+    "TS2_mean",
+    "TS2_std",
+    "TS2_min",
+    "TS2_max",
+    "TS2_q10",
+    "TS2_q90",
+    "TS2_first_half_mean",
+    "TS2_second_half_mean",
+    "TS3_mean",
+    "TS3_std",
+    "TS3_min",
+    "TS3_max",
+    "TS3_q10",
+    "TS3_q90",
+    "TS3_first_half_mean",
+    "TS3_second_half_mean",
+    "TS4_mean",
+    "TS4_std",
+    "TS4_min",
+    "TS4_max",
+    "TS4_q10",
+    "TS4_q90",
+    "TS4_first_half_mean",
+    "TS4_second_half_mean",
+    "VS1_mean",
+    "VS1_std",
+    "VS1_min",
+    "VS1_max",
+    "VS1_q10",
+    "VS1_q90",
+    "VS1_first_half_mean",
+    "VS1_second_half_mean",
+    "EPS1_mean",
+    "EPS1_std",
+    "EPS1_min",
+    "EPS1_max",
+    "EPS1_q10",
+    "EPS1_q90",
+    "EPS1_first_half_mean",
+    "EPS1_second_half_mean",
+    "PS1_mean",
+    "PS1_std",
+    "PS1_min",
+    "PS1_max",
+    "PS1_q10",
+    "PS1_q90",
+    "PS1_first_half_mean",
+    "PS1_second_half_mean",
+    "PS2_mean",
+    "PS2_std",
+    "PS2_min",
+    "PS2_max",
+    "PS2_q10",
+    "PS2_q90",
+    "PS2_first_half_mean",
+    "PS2_second_half_mean"
+  ],
+  "split": {
+    "policy": "entire four-condition combinations held out, fixed seeded split with class coverage",
+    "counts": {
+      "train": 1377,
+      "validation": 305,
+      "test": 523
+    },
+    "group_ids": {
+      "train": [
+        3,
+        5,
+        7,
+        8,
+        20,
+        22,
+        23,
+        24,
+        25,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42,
+        43,
+        44,
+        46,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        67,
+        68,
+        70,
+        71,
+        75,
+        76,
+        77,
+        79,
+        83,
+        84,
+        85,
+        87,
+        89,
+        90,
+        91,
+        92,
+        93,
+        95,
+        96,
+        98,
+        101,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        111,
+        112,
+        115,
+        120,
+        121,
+        122,
+        123,
+        124,
+        126,
+        127,
+        128,
+        129,
+        131,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        142,
+        143
+      ],
+      "validation": [
+        0,
+        1,
+        2,
+        6,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        21,
+        28,
+        30,
+        41,
+        47,
+        57,
+        72,
+        74,
+        80,
+        81,
+        86,
+        88,
+        99,
+        102,
+        114,
+        116,
+        118,
+        130,
+        141
+      ],
+      "test": [
+        4,
+        9,
+        11,
+        12,
+        18,
+        19,
+        26,
+        27,
+        45,
+        51,
+        55,
+        56,
+        64,
+        65,
+        66,
+        69,
+        73,
+        78,
+        82,
+        94,
+        97,
+        100,
+        110,
+        113,
+        117,
+        119,
+        125,
+        132,
+        133
+      ]
+    }
+  },
+  "targets": {
+    "cooler": {
+      "selected": "logistic",
+      "validation": {
+        "majority": {
+          "balanced_accuracy": 0.3333333333333333,
+          "macro_f1": 0.14125753660637383
+        },
+        "logistic": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        "extra_trees": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      },
+      "test": {
+        "majority": {
+          "balanced_accuracy": 0.3333333333333333,
+          "macro_f1": 0.0988056460369164
+        },
+        "logistic": {
+          "balanced_accuracy": 0.9896157840083074,
+          "macro_f1": 0.9803579223046704,
+          "confusion_matrix": [
+            [
+              91,
+              0,
+              0
+            ],
+            [
+              0,
+              111,
+              0
+            ],
+            [
+              0,
+              10,
+              311
+            ]
+          ],
+          "classes": [
+            3,
+            20,
+            100
+          ]
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.9927310488058151,
+          "macro_f1": 0.9841923931343332
+        }
+      }
+    },
+    "valve": {
+      "selected": "logistic",
+      "validation": {
+        "majority": {
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08783783783783784
+        },
+        "logistic": {
+          "balanced_accuracy": 0.6251488095238096,
+          "macro_f1": 0.599788650399919
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.2730731074481074,
+          "macro_f1": 0.23585796387520525
+        }
+      },
+      "test": {
+        "majority": {
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.17148241206030151
+        },
+        "logistic": {
+          "balanced_accuracy": 0.6893210955710956,
+          "macro_f1": 0.6175883146277169,
+          "confusion_matrix": [
+            [
+              74,
+              5,
+              0,
+              1
+            ],
+            [
+              7,
+              101,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              41,
+              19
+            ],
+            [
+              0,
+              0,
+              210,
+              63
+            ]
+          ],
+          "classes": [
+            73,
+            80,
+            90,
+            100
+          ]
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.32818535631035634,
+          "macro_f1": 0.35713932175499685
+        }
+      }
+    },
+    "pump_leakage": {
+      "selected": "logistic",
+      "validation": {
+        "majority": {
+          "balanced_accuracy": 0.3333333333333333,
+          "macro_f1": 0.1778846153846154
+        },
+        "logistic": {
+          "balanced_accuracy": 0.9858624609263996,
+          "macro_f1": 0.986301175582593
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.9722548635592113,
+          "macro_f1": 0.9726310726310726
+        }
+      },
+      "test": {
+        "majority": {
+          "balanced_accuracy": 0.3333333333333333,
+          "macro_f1": 0.25355450236966826
+        },
+        "logistic": {
+          "balanced_accuracy": 0.9963768115942028,
+          "macro_f1": 0.9976601030574465,
+          "confusion_matrix": [
+            [
+              321,
+              0,
+              0
+            ],
+            [
+              0,
+              110,
+              0
+            ],
+            [
+              1,
+              0,
+              91
+            ]
+          ],
+          "classes": [
+            0,
+            1,
+            2
+          ]
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.9818840579710145,
+          "macro_f1": 0.9842182287652195
+        }
+      }
+    },
+    "accumulator": {
+      "selected": "extra_trees",
+      "validation": {
+        "majority": {
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.046130952380952384
+        },
+        "logistic": {
+          "balanced_accuracy": 0.6743055739355798,
+          "macro_f1": 0.6510672123575348
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.8457786500263161,
+          "macro_f1": 0.816980541613072
+        }
+      },
+      "test": {
+        "majority": {
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.051457975986277875
+        },
+        "logistic": {
+          "balanced_accuracy": 0.7015027665995976,
+          "macro_f1": 0.6900975968943841
+        },
+        "extra_trees": {
+          "balanced_accuracy": 0.8763392857142858,
+          "macro_f1": 0.81609233542079,
+          "confusion_matrix": [
+            [
+              223,
+              26,
+              1,
+              30
+            ],
+            [
+              6,
+              85,
+              21,
+              0
+            ],
+            [
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              57
+            ]
+          ],
+          "classes": [
+            90,
+            100,
+            115,
+            130
+          ]
+        }
+      }
+    }
+  },
+  "limits": "One rig, controlled cycles; not field refinery or independent asset validation. Labels and stability flag excluded from features. Group-level holdout does not eliminate all same-rig dependencies.",
+  "runtime": {
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}
